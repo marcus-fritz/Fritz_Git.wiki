@@ -1,0 +1,1 @@
+![](https://github.com/marcus-fritz/Fritz_Git/blob/main/DocsNeu/Fritz.jpg)
